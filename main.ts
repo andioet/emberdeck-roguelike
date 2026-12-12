@@ -1,10 +1,10 @@
-// Emberdeck entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its
-// ES modules, no library and no network request), and this program hands it in. It copies
-// game/ and screenshots/ from beside this file to /output and writes /output/dossier.json,
-// the summary the judge reads, with the vendored make.fun library. The game itself is a
-// roguelike deckbuilder: climb a branching map of rooms, fight intent-telegraphing
-// foes with a hand of cards and three energy a turn, and fell the Ashen Warden.
+// Emberdeck — a roguelike deckbuilder for the browser, no network, no libraries.
+// You climb eight floors of branching rooms (fights, elites, rests, shops, shrines),
+// drafting cards and relics as you go, and every enemy shows its next move before
+// you commit your three energy. Beat the Ashen Warden at the top or burn trying.
+// This file is only the hand-in: it gathers game/ plus screenshots/ into the
+// output folder and writes the dossier the judge reads, using the vendored
+// make.fun helper. Run it with Node 22; the game itself is plain static files.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
